@@ -1,0 +1,52 @@
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Slate Studio · v2.0.0 */
+/* Critique: Dark slate control-room shell keeps contrast sharp while framing the brightly lit 3D office diorama. */
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --bg-canvas: #0f141c;
+  --bg-panel: #151c26;
+  --bg-surface: #1c2532;
+  --bg-surface-hover: #243041;
+  --bg-elevated: #212c3b;
+
+  --border-subtle: #283446;
+  --border-strong: #394a62;
+
+  --text-primary: #eef2f7;
+  --text-secondary: #a7b6ca;
+  --text-muted: #7b8da6;
+  --text-inverse: #0f141c;
+
+  --accent-primary: #2f7df6;
+  --accent-primary-hover: #488ef8;
+  --accent-primary-soft: rgba(47, 125, 246, 0.16);
+  --accent-focus: #60a5fa;
+
+  --status-working: #10b981;
+  --status-thinking: #f59e0b;
+  --status-walking: #38bdf8;
+  --status-discussing: #fb7185;
+  --status-coffee: #a87b51;
+  --status-idle: #6c7d96;
+
+  --agent-rafi: #eab308;
+  --agent-nadya: #14b8a6;
+  --agent-dimas: #2f7df6;
+  --agent-arga: #f97316;
+
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.16);
+  --warning-soft: rgba(245, 158, 11, 0.16);
+  --success-soft: rgba(16, 185, 129, 0.16);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+
+  --dur-micro: 120ms;
+  --dur-short: 180ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
